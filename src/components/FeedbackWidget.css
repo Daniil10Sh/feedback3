@@ -1,0 +1,104 @@
+.feedback-widget {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+  }
+  
+  .feedback-widget h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .feedback-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+  
+  .feedback-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .feedback-btn.good {
+    background-color: #4caf50;
+    color: white;
+  }
+  
+  .feedback-btn.good:hover {
+    background-color: #45a049;
+  }
+  
+  .feedback-btn.neutral {
+    background-color: #ff9800;
+    color: white;
+  }
+  
+  .feedback-btn.neutral:hover {
+    background-color: #e68a00;
+  }
+  
+  .feedback-btn.bad {
+    background-color: #f44336;
+    color: white;
+  }
+  
+  .feedback-btn.bad:hover {
+    background-color: #da190b;
+  }
+  
+  .statistics {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #eee;
+  }
+  
+  .statistics h3 {
+    margin-top: 0;
+    color: #333;
+    text-align: center;
+  }
+  
+  .stats-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .stat-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .stat-item:last-child {
+    border-bottom: none;
+  }
+  
+  .stat-label {
+    font-weight: bold;
+    color: #555;
+  }
+  
+  .stat-value {
+    color: #333;
+  }
+  
+  .statistics p {
+    text-align: center;
+    color: #666;
+    font-style: italic;
+  }
